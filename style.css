@@ -140,16 +140,17 @@ nav {
 /* ── PAGE LAYOUT ─────────────────────────── */
 .page-layout {
   position: relative;
-  z-index: 3;
-  height: 100vh;                  /* 🛠️ CHANGED: Lock it strictly to 100% viewport height */
-  overflow: hidden;               /* 🛠️ ADDED: Hard stop—cuts off any extra space so the user CANNOT scroll */
+  z-index: 3;               /* 🛠️ ADDED: Hard stop—cuts off any extra space so the user CANNOT scroll */
   display: flex;
   align-items: center;
   justify-content: space-between; 
   padding: 100px 5vw 0px 6vw;     /* 🛠️ UPDATED: Removed bottom padding so elements can sit flush if needed */
   gap: 2rem;
   max-width: 1250px; 
+  height: 100vh;
+  overflow: hidden;
 }
+
 
 /* ── HERO ────────────────────────────────── */
 .hero {
@@ -1129,4 +1130,73 @@ nav {
 #nav-sayhello.open {
   background: var(--purple-soft);
   color: var(--purple);
+}
+
+/* ==========================
+   MOBILE RESPONSIVE
+========================== */
+@media (max-width: 768px) {
+
+  nav {
+    width: 95%;
+    padding: 0.8rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .page-layout {
+    flex-direction: column;
+    height: auto;
+    overflow: visible;
+    padding: 120px 20px 40px;
+    text-align: center;
+  }
+
+  .hero {
+    max-width: 100%;
+    align-items: center;
+  }
+
+  .hero-desc,
+  .hero-subtitle {
+    margin-left: 0;
+    max-width: 100%;
+  }
+
+  .gojo-side {
+    width: min(85vw, 350px);
+    margin: 0;
+    top: 0;
+  }
+
+  .widget {
+    position: static;
+    width: 100%;
+    max-width: 320px;
+    margin: 15px auto;
+  }
+
+  .hero-links {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .diary-card-top {
+    flex-direction: column;
+  }
+
+  .diary-card-image {
+    width: 100%;
+    min-width: unset;
+    height: auto;
+  }
+
+  .scrapbook-grid {
+    grid-template-columns: 1fr;
+  }
 }
