@@ -1137,16 +1137,30 @@ nav {
 ========================== */
 @media (max-width: 768px) {
 
+
   nav {
-    width: 95%;
-    padding: 0.8rem;
-    flex-wrap: wrap;
-    justify-content: center;
+    padding: 0.45rem 1rem;
+    width: calc(100% - 20px);
+    top: 10px;
   }
 
-  .nav-links {
-    flex-wrap: wrap;
-    justify-content: center;
+  .nav-cat {
+    width: 40px;
+    height: 40px;
+  }
+
+  .nav-links a {
+    font-size: 0.7rem;
+    padding: 0.35rem 0.7rem;
+  }
+
+  .nav-social-btn {
+    font-size: 0.65rem;
+    padding: 0.45rem;
+  }
+
+  .nav-social-btn span {
+    display: none;
   }
 
   .page-layout {
