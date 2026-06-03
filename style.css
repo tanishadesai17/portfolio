@@ -1138,15 +1138,21 @@ nav {
 @media (max-width: 768px) {
 
 
-  nav {
-    padding: 0.45rem 1rem;
-    width: calc(100% - 20px);
-    top: 10px;
+ nav {
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 12px;
+  }
+
+  .nav-socials {
+    width: 100%;
+    justify-content: center;
+    margin-left: 0;
   }
 
   .nav-cat {
-    width: 40px;
-    height: 40px;
+    width: 35px;
+    height: 35px;
   }
 
   .nav-links a {
